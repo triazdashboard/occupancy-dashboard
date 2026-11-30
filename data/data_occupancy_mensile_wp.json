@@ -1,47 +1,11 @@
 {
-  "updated_at": "2026-11-26 04:00",
+  "updated_at": "2026-11-30 08:37",
   "range_label": "Ultimi 30 giorni",
   "cities": [
     {
       "site_name": "EH Milano",
       "month_label": "Ultimi 30 giorni",
       "occupancy_daily": [
-        {
-          "day": "28",
-          "date": "2026-10-28",
-          "occupied": 65,
-          "free": 56,
-          "percentage": 53.7,
-          "is_weekend": false,
-          "has_data": true
-        },
-        {
-          "day": "29",
-          "date": "2026-10-29",
-          "occupied": 60,
-          "free": 61,
-          "percentage": 49.6,
-          "is_weekend": false,
-          "has_data": true
-        },
-        {
-          "day": "30",
-          "date": "2026-10-30",
-          "occupied": 35,
-          "free": 86,
-          "percentage": 28.9,
-          "is_weekend": false,
-          "has_data": true
-        },
-        {
-          "day": "31",
-          "date": "2026-10-31",
-          "occupied": null,
-          "free": null,
-          "percentage": null,
-          "is_weekend": true,
-          "has_data": false
-        },
         {
           "day": "01",
           "date": "2026-11-01",
@@ -270,9 +234,45 @@
         {
           "day": "26",
           "date": "2026-11-26",
-          "occupied": 45,
-          "free": 76,
-          "percentage": 37.2,
+          "occupied": 46,
+          "free": 75,
+          "percentage": 38,
+          "is_weekend": false,
+          "has_data": true
+        },
+        {
+          "day": "27",
+          "date": "2026-11-27",
+          "occupied": 35,
+          "free": 86,
+          "percentage": 28.9,
+          "is_weekend": false,
+          "has_data": true
+        },
+        {
+          "day": "28",
+          "date": "2026-11-28",
+          "occupied": null,
+          "free": null,
+          "percentage": null,
+          "is_weekend": true,
+          "has_data": false
+        },
+        {
+          "day": "29",
+          "date": "2026-11-29",
+          "occupied": null,
+          "free": null,
+          "percentage": null,
+          "is_weekend": true,
+          "has_data": false
+        },
+        {
+          "day": "30",
+          "date": "2026-11-30",
+          "occupied": 42,
+          "free": 79,
+          "percentage": 34.7,
           "is_weekend": false,
           "has_data": true
         }
@@ -282,42 +282,6 @@
       "site_name": "EH Roma A",
       "month_label": "Ultimi 30 giorni",
       "occupancy_daily": [
-        {
-          "day": "28",
-          "date": "2026-10-28",
-          "occupied": 191,
-          "free": 86,
-          "percentage": 69,
-          "is_weekend": false,
-          "has_data": true
-        },
-        {
-          "day": "29",
-          "date": "2026-10-29",
-          "occupied": 159,
-          "free": 118,
-          "percentage": 57.4,
-          "is_weekend": false,
-          "has_data": true
-        },
-        {
-          "day": "30",
-          "date": "2026-10-30",
-          "occupied": 115,
-          "free": 162,
-          "percentage": 41.5,
-          "is_weekend": false,
-          "has_data": true
-        },
-        {
-          "day": "31",
-          "date": "2026-10-31",
-          "occupied": null,
-          "free": null,
-          "percentage": null,
-          "is_weekend": true,
-          "has_data": false
-        },
         {
           "day": "01",
           "date": "2026-11-01",
@@ -546,9 +510,45 @@
         {
           "day": "26",
           "date": "2026-11-26",
-          "occupied": 172,
-          "free": 105,
-          "percentage": 62.1,
+          "occupied": 167,
+          "free": 110,
+          "percentage": 60.3,
+          "is_weekend": false,
+          "has_data": true
+        },
+        {
+          "day": "27",
+          "date": "2026-11-27",
+          "occupied": 133,
+          "free": 144,
+          "percentage": 48,
+          "is_weekend": false,
+          "has_data": true
+        },
+        {
+          "day": "28",
+          "date": "2026-11-28",
+          "occupied": null,
+          "free": null,
+          "percentage": null,
+          "is_weekend": true,
+          "has_data": false
+        },
+        {
+          "day": "29",
+          "date": "2026-11-29",
+          "occupied": null,
+          "free": null,
+          "percentage": null,
+          "is_weekend": true,
+          "has_data": false
+        },
+        {
+          "day": "30",
+          "date": "2026-11-30",
+          "occupied": 151,
+          "free": 126,
+          "percentage": 54.5,
           "is_weekend": false,
           "has_data": true
         }
