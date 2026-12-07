@@ -1,20 +1,11 @@
 {
-  "updated_at": "2026-12-06 04:01",
+  "updated_at": "2026-12-07 04:01",
   "range_label": "Ultimi 30 giorni",
   "cities": [
     {
       "site_name": "EH Milano",
       "month_label": "Ultimi 30 giorni",
       "occupancy_daily": [
-        {
-          "day": "07",
-          "date": "2026-11-07",
-          "occupied": null,
-          "free": null,
-          "percentage": null,
-          "is_weekend": true,
-          "has_data": false
-        },
         {
           "day": "08",
           "date": "2026-11-08",
@@ -275,6 +266,15 @@
           "percentage": null,
           "is_weekend": true,
           "has_data": false
+        },
+        {
+          "day": "07",
+          "date": "2026-12-07",
+          "occupied": null,
+          "free": null,
+          "percentage": null,
+          "is_weekend": false,
+          "has_data": false
         }
       ]
     },
@@ -282,15 +282,6 @@
       "site_name": "EH Roma A",
       "month_label": "Ultimi 30 giorni",
       "occupancy_daily": [
-        {
-          "day": "07",
-          "date": "2026-11-07",
-          "occupied": null,
-          "free": null,
-          "percentage": null,
-          "is_weekend": true,
-          "has_data": false
-        },
         {
           "day": "08",
           "date": "2026-11-08",
@@ -551,6 +542,15 @@
           "percentage": null,
           "is_weekend": true,
           "has_data": false
+        },
+        {
+          "day": "07",
+          "date": "2026-12-07",
+          "occupied": 121,
+          "free": 156,
+          "percentage": 43.7,
+          "is_weekend": false,
+          "has_data": true
         }
       ]
     }
