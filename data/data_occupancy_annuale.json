@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 04:00",
+  "updated_at": "2026-12-10 04:00",
   "cities": [
     {
       "site_name": "EH Milano",
@@ -199,10 +199,10 @@
             {
               "period": "2026-12",
               "label": "Dic",
-              "avg_occupied": 49.4,
+              "avg_occupied": 50.2,
               "avg_bookable": 121,
-              "avg_occupancy_pct": 40.8,
-              "working_days": 5
+              "avg_occupancy_pct": 41.5,
+              "working_days": 6
             }
           ]
         }
@@ -408,10 +408,10 @@
             {
               "period": "2026-12",
               "label": "Dic",
-              "avg_occupied": 160.8,
+              "avg_occupied": 163.1,
               "avg_bookable": 277,
-              "avg_occupancy_pct": 58.1,
-              "working_days": 6
+              "avg_occupancy_pct": 58.9,
+              "working_days": 7
             }
           ]
         }
