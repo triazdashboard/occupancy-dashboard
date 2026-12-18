@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 04:00",
+  "updated_at": "2026-12-18 04:00",
   "range_label": "Ultimi 30 giorni lavorativi",
   "cities": [
     {
@@ -12,6 +12,13 @@
           "booking_rate_pct": 100,
           "max_capacity": 8,
           "days": [
+            {
+              "date": "2026-12-17",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 8,
+              "booking_rate_pct": 100
+            },
             {
               "date": "2026-12-16",
               "day_name": "Wednesday",
@@ -148,13 +155,6 @@
             {
               "date": "2026-11-17",
               "day_name": "Tuesday",
-              "available_hours": 8,
-              "booked_hours": 8,
-              "booking_rate_pct": 100
-            },
-            {
-              "date": "2026-11-16",
-              "day_name": "Monday",
               "available_hours": 8,
               "booked_hours": 8,
               "booking_rate_pct": 100
@@ -169,6 +169,13 @@
           "max_capacity": 3,
           "days": [
             {
+              "date": "2026-12-17",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 8,
+              "booking_rate_pct": 100
+            },
+            {
               "date": "2026-12-16",
               "day_name": "Wednesday",
               "available_hours": 8,
@@ -307,13 +314,6 @@
               "available_hours": 8,
               "booked_hours": 8,
               "booking_rate_pct": 100
-            },
-            {
-              "date": "2026-11-16",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 8,
-              "booking_rate_pct": 100
             }
           ]
         },
@@ -324,6 +324,13 @@
           "booking_rate_pct": 39.5,
           "max_capacity": 20,
           "days": [
+            {
+              "date": "2026-12-17",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 0,
+              "booking_rate_pct": 0
+            },
             {
               "date": "2026-12-16",
               "day_name": "Wednesday",
@@ -463,23 +470,23 @@
               "available_hours": 8,
               "booked_hours": 2,
               "booking_rate_pct": 25
-            },
-            {
-              "date": "2026-11-16",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
             }
           ]
         },
         {
           "room_name": "MI4PARALIMPIADE",
           "total_available_hours": 168,
-          "total_booked_hours": 63.199999999999996,
-          "booking_rate_pct": 37.6,
+          "total_booked_hours": 62.3,
+          "booking_rate_pct": 37.1,
           "max_capacity": 6,
           "days": [
+            {
+              "date": "2026-12-17",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 0,
+              "booking_rate_pct": 0
+            },
             {
               "date": "2026-12-16",
               "day_name": "Wednesday",
@@ -619,179 +626,23 @@
               "available_hours": 8,
               "booked_hours": 3.3,
               "booking_rate_pct": 41.3
-            },
-            {
-              "date": "2026-11-16",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 0.9,
-              "booking_rate_pct": 11.3
-            }
-          ]
-        },
-        {
-          "room_name": "MI1ARMANI",
-          "total_available_hours": 168,
-          "total_booked_hours": 53.900000000000006,
-          "booking_rate_pct": 32.1,
-          "max_capacity": 16,
-          "days": [
-            {
-              "date": "2026-12-16",
-              "day_name": "Wednesday",
-              "available_hours": 8,
-              "booked_hours": 1.5,
-              "booking_rate_pct": 18.8
-            },
-            {
-              "date": "2026-12-15",
-              "day_name": "Tuesday",
-              "available_hours": 8,
-              "booked_hours": 2,
-              "booking_rate_pct": 25
-            },
-            {
-              "date": "2026-12-14",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 4.9,
-              "booking_rate_pct": 61.3
-            },
-            {
-              "date": "2026-12-11",
-              "day_name": "Friday",
-              "available_hours": 8,
-              "booked_hours": 2.9,
-              "booking_rate_pct": 36.3
-            },
-            {
-              "date": "2026-12-10",
-              "day_name": "Thursday",
-              "available_hours": 8,
-              "booked_hours": 1.4,
-              "booking_rate_pct": 17.5
-            },
-            {
-              "date": "2026-12-09",
-              "day_name": "Wednesday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
-            },
-            {
-              "date": "2026-12-04",
-              "day_name": "Friday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
-            },
-            {
-              "date": "2026-12-03",
-              "day_name": "Thursday",
-              "available_hours": 8,
-              "booked_hours": 2.3,
-              "booking_rate_pct": 28.8
-            },
-            {
-              "date": "2026-12-02",
-              "day_name": "Wednesday",
-              "available_hours": 8,
-              "booked_hours": 3.1,
-              "booking_rate_pct": 38.8
-            },
-            {
-              "date": "2026-12-01",
-              "day_name": "Tuesday",
-              "available_hours": 8,
-              "booked_hours": 1.8,
-              "booking_rate_pct": 22.5
-            },
-            {
-              "date": "2026-11-30",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
-            },
-            {
-              "date": "2026-11-27",
-              "day_name": "Friday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
-            },
-            {
-              "date": "2026-11-26",
-              "day_name": "Thursday",
-              "available_hours": 8,
-              "booked_hours": 8,
-              "booking_rate_pct": 100
-            },
-            {
-              "date": "2026-11-25",
-              "day_name": "Wednesday",
-              "available_hours": 8,
-              "booked_hours": 8,
-              "booking_rate_pct": 100
-            },
-            {
-              "date": "2026-11-24",
-              "day_name": "Tuesday",
-              "available_hours": 8,
-              "booked_hours": 4,
-              "booking_rate_pct": 50
-            },
-            {
-              "date": "2026-11-23",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
-            },
-            {
-              "date": "2026-11-20",
-              "day_name": "Friday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
-            },
-            {
-              "date": "2026-11-19",
-              "day_name": "Thursday",
-              "available_hours": 8,
-              "booked_hours": 8,
-              "booking_rate_pct": 100
-            },
-            {
-              "date": "2026-11-18",
-              "day_name": "Wednesday",
-              "available_hours": 8,
-              "booked_hours": 2.5,
-              "booking_rate_pct": 31.3
-            },
-            {
-              "date": "2026-11-17",
-              "day_name": "Tuesday",
-              "available_hours": 8,
-              "booked_hours": 2,
-              "booking_rate_pct": 25
-            },
-            {
-              "date": "2026-11-16",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 1.5,
-              "booking_rate_pct": 18.8
             }
           ]
         },
         {
           "room_name": "MI2AGNELLI",
           "total_available_hours": 168,
-          "total_booked_hours": 52.4,
-          "booking_rate_pct": 31.2,
+          "total_booked_hours": 54.39999999999999,
+          "booking_rate_pct": 32.4,
           "max_capacity": 12,
           "days": [
+            {
+              "date": "2026-12-17",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 2,
+              "booking_rate_pct": 25
+            },
             {
               "date": "2026-12-16",
               "day_name": "Wednesday",
@@ -931,23 +782,335 @@
               "available_hours": 8,
               "booked_hours": 1.8,
               "booking_rate_pct": 22.5
+            }
+          ]
+        },
+        {
+          "room_name": "MI1ARMANI",
+          "total_available_hours": 168,
+          "total_booked_hours": 53.400000000000006,
+          "booking_rate_pct": 31.8,
+          "max_capacity": 16,
+          "days": [
+            {
+              "date": "2026-12-17",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 1,
+              "booking_rate_pct": 12.5
             },
             {
-              "date": "2026-11-16",
+              "date": "2026-12-16",
+              "day_name": "Wednesday",
+              "available_hours": 8,
+              "booked_hours": 1.5,
+              "booking_rate_pct": 18.8
+            },
+            {
+              "date": "2026-12-15",
+              "day_name": "Tuesday",
+              "available_hours": 8,
+              "booked_hours": 2,
+              "booking_rate_pct": 25
+            },
+            {
+              "date": "2026-12-14",
+              "day_name": "Monday",
+              "available_hours": 8,
+              "booked_hours": 4.9,
+              "booking_rate_pct": 61.3
+            },
+            {
+              "date": "2026-12-11",
+              "day_name": "Friday",
+              "available_hours": 8,
+              "booked_hours": 2.9,
+              "booking_rate_pct": 36.3
+            },
+            {
+              "date": "2026-12-10",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 1.4,
+              "booking_rate_pct": 17.5
+            },
+            {
+              "date": "2026-12-09",
+              "day_name": "Wednesday",
+              "available_hours": 8,
+              "booked_hours": 0,
+              "booking_rate_pct": 0
+            },
+            {
+              "date": "2026-12-04",
+              "day_name": "Friday",
+              "available_hours": 8,
+              "booked_hours": 0,
+              "booking_rate_pct": 0
+            },
+            {
+              "date": "2026-12-03",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 2.3,
+              "booking_rate_pct": 28.8
+            },
+            {
+              "date": "2026-12-02",
+              "day_name": "Wednesday",
+              "available_hours": 8,
+              "booked_hours": 3.1,
+              "booking_rate_pct": 38.8
+            },
+            {
+              "date": "2026-12-01",
+              "day_name": "Tuesday",
+              "available_hours": 8,
+              "booked_hours": 1.8,
+              "booking_rate_pct": 22.5
+            },
+            {
+              "date": "2026-11-30",
               "day_name": "Monday",
               "available_hours": 8,
               "booked_hours": 0,
               "booking_rate_pct": 0
+            },
+            {
+              "date": "2026-11-27",
+              "day_name": "Friday",
+              "available_hours": 8,
+              "booked_hours": 0,
+              "booking_rate_pct": 0
+            },
+            {
+              "date": "2026-11-26",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 8,
+              "booking_rate_pct": 100
+            },
+            {
+              "date": "2026-11-25",
+              "day_name": "Wednesday",
+              "available_hours": 8,
+              "booked_hours": 8,
+              "booking_rate_pct": 100
+            },
+            {
+              "date": "2026-11-24",
+              "day_name": "Tuesday",
+              "available_hours": 8,
+              "booked_hours": 4,
+              "booking_rate_pct": 50
+            },
+            {
+              "date": "2026-11-23",
+              "day_name": "Monday",
+              "available_hours": 8,
+              "booked_hours": 0,
+              "booking_rate_pct": 0
+            },
+            {
+              "date": "2026-11-20",
+              "day_name": "Friday",
+              "available_hours": 8,
+              "booked_hours": 0,
+              "booking_rate_pct": 0
+            },
+            {
+              "date": "2026-11-19",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 8,
+              "booking_rate_pct": 100
+            },
+            {
+              "date": "2026-11-18",
+              "day_name": "Wednesday",
+              "available_hours": 8,
+              "booked_hours": 2.5,
+              "booking_rate_pct": 31.3
+            },
+            {
+              "date": "2026-11-17",
+              "day_name": "Tuesday",
+              "available_hours": 8,
+              "booked_hours": 2,
+              "booking_rate_pct": 25
+            }
+          ]
+        },
+        {
+          "room_name": "MI4MARCEGAGLIA",
+          "total_available_hours": 168,
+          "total_booked_hours": 49.9,
+          "booking_rate_pct": 29.7,
+          "max_capacity": 12,
+          "days": [
+            {
+              "date": "2026-12-17",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 0,
+              "booking_rate_pct": 0
+            },
+            {
+              "date": "2026-12-16",
+              "day_name": "Wednesday",
+              "available_hours": 8,
+              "booked_hours": 0,
+              "booking_rate_pct": 0
+            },
+            {
+              "date": "2026-12-15",
+              "day_name": "Tuesday",
+              "available_hours": 8,
+              "booked_hours": 0.9,
+              "booking_rate_pct": 11.3
+            },
+            {
+              "date": "2026-12-14",
+              "day_name": "Monday",
+              "available_hours": 8,
+              "booked_hours": 0,
+              "booking_rate_pct": 0
+            },
+            {
+              "date": "2026-12-11",
+              "day_name": "Friday",
+              "available_hours": 8,
+              "booked_hours": 0,
+              "booking_rate_pct": 0
+            },
+            {
+              "date": "2026-12-10",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 2.4,
+              "booking_rate_pct": 30
+            },
+            {
+              "date": "2026-12-09",
+              "day_name": "Wednesday",
+              "available_hours": 8,
+              "booked_hours": 0,
+              "booking_rate_pct": 0
+            },
+            {
+              "date": "2026-12-04",
+              "day_name": "Friday",
+              "available_hours": 8,
+              "booked_hours": 0,
+              "booking_rate_pct": 0
+            },
+            {
+              "date": "2026-12-03",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 0,
+              "booking_rate_pct": 0
+            },
+            {
+              "date": "2026-12-02",
+              "day_name": "Wednesday",
+              "available_hours": 8,
+              "booked_hours": 4,
+              "booking_rate_pct": 50
+            },
+            {
+              "date": "2026-12-01",
+              "day_name": "Tuesday",
+              "available_hours": 8,
+              "booked_hours": 8,
+              "booking_rate_pct": 100
+            },
+            {
+              "date": "2026-11-30",
+              "day_name": "Monday",
+              "available_hours": 8,
+              "booked_hours": 6,
+              "booking_rate_pct": 75
+            },
+            {
+              "date": "2026-11-27",
+              "day_name": "Friday",
+              "available_hours": 8,
+              "booked_hours": 0,
+              "booking_rate_pct": 0
+            },
+            {
+              "date": "2026-11-26",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 2.4,
+              "booking_rate_pct": 30
+            },
+            {
+              "date": "2026-11-25",
+              "day_name": "Wednesday",
+              "available_hours": 8,
+              "booked_hours": 4,
+              "booking_rate_pct": 50
+            },
+            {
+              "date": "2026-11-24",
+              "day_name": "Tuesday",
+              "available_hours": 8,
+              "booked_hours": 4,
+              "booking_rate_pct": 50
+            },
+            {
+              "date": "2026-11-23",
+              "day_name": "Monday",
+              "available_hours": 8,
+              "booked_hours": 2.8,
+              "booking_rate_pct": 35
+            },
+            {
+              "date": "2026-11-20",
+              "day_name": "Friday",
+              "available_hours": 8,
+              "booked_hours": 0,
+              "booking_rate_pct": 0
+            },
+            {
+              "date": "2026-11-19",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 7.9,
+              "booking_rate_pct": 98.8
+            },
+            {
+              "date": "2026-11-18",
+              "day_name": "Wednesday",
+              "available_hours": 8,
+              "booked_hours": 1.5,
+              "booking_rate_pct": 18.8
+            },
+            {
+              "date": "2026-11-17",
+              "day_name": "Tuesday",
+              "available_hours": 8,
+              "booked_hours": 6,
+              "booking_rate_pct": 75
             }
           ]
         },
         {
           "room_name": "MI4OLIMPIADE",
           "total_available_hours": 168,
-          "total_booked_hours": 50.9,
-          "booking_rate_pct": 30.3,
+          "total_booked_hours": 49.9,
+          "booking_rate_pct": 29.7,
           "max_capacity": 5,
           "days": [
+            {
+              "date": "2026-12-17",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 0,
+              "booking_rate_pct": 0
+            },
             {
               "date": "2026-12-16",
               "day_name": "Wednesday",
@@ -1087,179 +1250,23 @@
               "available_hours": 8,
               "booked_hours": 2.2,
               "booking_rate_pct": 27.5
-            },
-            {
-              "date": "2026-11-16",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 1,
-              "booking_rate_pct": 12.5
-            }
-          ]
-        },
-        {
-          "room_name": "MI4MARCEGAGLIA",
-          "total_available_hours": 168,
-          "total_booked_hours": 49.9,
-          "booking_rate_pct": 29.7,
-          "max_capacity": 12,
-          "days": [
-            {
-              "date": "2026-12-16",
-              "day_name": "Wednesday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
-            },
-            {
-              "date": "2026-12-15",
-              "day_name": "Tuesday",
-              "available_hours": 8,
-              "booked_hours": 0.9,
-              "booking_rate_pct": 11.3
-            },
-            {
-              "date": "2026-12-14",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
-            },
-            {
-              "date": "2026-12-11",
-              "day_name": "Friday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
-            },
-            {
-              "date": "2026-12-10",
-              "day_name": "Thursday",
-              "available_hours": 8,
-              "booked_hours": 2.4,
-              "booking_rate_pct": 30
-            },
-            {
-              "date": "2026-12-09",
-              "day_name": "Wednesday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
-            },
-            {
-              "date": "2026-12-04",
-              "day_name": "Friday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
-            },
-            {
-              "date": "2026-12-03",
-              "day_name": "Thursday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
-            },
-            {
-              "date": "2026-12-02",
-              "day_name": "Wednesday",
-              "available_hours": 8,
-              "booked_hours": 4,
-              "booking_rate_pct": 50
-            },
-            {
-              "date": "2026-12-01",
-              "day_name": "Tuesday",
-              "available_hours": 8,
-              "booked_hours": 8,
-              "booking_rate_pct": 100
-            },
-            {
-              "date": "2026-11-30",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 6,
-              "booking_rate_pct": 75
-            },
-            {
-              "date": "2026-11-27",
-              "day_name": "Friday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
-            },
-            {
-              "date": "2026-11-26",
-              "day_name": "Thursday",
-              "available_hours": 8,
-              "booked_hours": 2.4,
-              "booking_rate_pct": 30
-            },
-            {
-              "date": "2026-11-25",
-              "day_name": "Wednesday",
-              "available_hours": 8,
-              "booked_hours": 4,
-              "booking_rate_pct": 50
-            },
-            {
-              "date": "2026-11-24",
-              "day_name": "Tuesday",
-              "available_hours": 8,
-              "booked_hours": 4,
-              "booking_rate_pct": 50
-            },
-            {
-              "date": "2026-11-23",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 2.8,
-              "booking_rate_pct": 35
-            },
-            {
-              "date": "2026-11-20",
-              "day_name": "Friday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
-            },
-            {
-              "date": "2026-11-19",
-              "day_name": "Thursday",
-              "available_hours": 8,
-              "booked_hours": 7.9,
-              "booking_rate_pct": 98.8
-            },
-            {
-              "date": "2026-11-18",
-              "day_name": "Wednesday",
-              "available_hours": 8,
-              "booked_hours": 1.5,
-              "booking_rate_pct": 18.8
-            },
-            {
-              "date": "2026-11-17",
-              "day_name": "Tuesday",
-              "available_hours": 8,
-              "booked_hours": 6,
-              "booking_rate_pct": 75
-            },
-            {
-              "date": "2026-11-16",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
             }
           ]
         },
         {
           "room_name": "MI1DESIGN",
           "total_available_hours": 168,
-          "total_booked_hours": 45.99999999999999,
-          "booking_rate_pct": 27.4,
+          "total_booked_hours": 44.199999999999996,
+          "booking_rate_pct": 26.3,
           "max_capacity": 4,
           "days": [
+            {
+              "date": "2026-12-17",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 1,
+              "booking_rate_pct": 12.5
+            },
             {
               "date": "2026-12-16",
               "day_name": "Wednesday",
@@ -1399,23 +1406,23 @@
               "available_hours": 8,
               "booked_hours": 1,
               "booking_rate_pct": 12.5
-            },
-            {
-              "date": "2026-11-16",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 2.8,
-              "booking_rate_pct": 35
             }
           ]
         },
         {
           "room_name": "MI1STYLE",
           "total_available_hours": 168,
-          "total_booked_hours": 44.49999999999999,
-          "booking_rate_pct": 26.5,
+          "total_booked_hours": 43.099999999999994,
+          "booking_rate_pct": 25.7,
           "max_capacity": 4,
           "days": [
+            {
+              "date": "2026-12-17",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 1,
+              "booking_rate_pct": 12.5
+            },
             {
               "date": "2026-12-16",
               "day_name": "Wednesday",
@@ -1555,23 +1562,23 @@
               "available_hours": 8,
               "booked_hours": 1.5,
               "booking_rate_pct": 18.8
-            },
-            {
-              "date": "2026-11-16",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 2.4,
-              "booking_rate_pct": 30
             }
           ]
         },
         {
           "room_name": "MI1BARILLA",
           "total_available_hours": 168,
-          "total_booked_hours": 32.39999999999999,
-          "booking_rate_pct": 19.3,
+          "total_booked_hours": 27.599999999999994,
+          "booking_rate_pct": 16.4,
           "max_capacity": 4,
           "days": [
+            {
+              "date": "2026-12-17",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 0,
+              "booking_rate_pct": 0
+            },
             {
               "date": "2026-12-16",
               "day_name": "Wednesday",
@@ -1711,23 +1718,23 @@
               "available_hours": 8,
               "booked_hours": 0.5,
               "booking_rate_pct": 6.3
-            },
-            {
-              "date": "2026-11-16",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 4.8,
-              "booking_rate_pct": 60
             }
           ]
         },
         {
           "room_name": "MI4EXPORT",
           "total_available_hours": 168,
-          "total_booked_hours": 27.1,
-          "booking_rate_pct": 16.1,
+          "total_booked_hours": 26.6,
+          "booking_rate_pct": 15.8,
           "max_capacity": 5,
           "days": [
+            {
+              "date": "2026-12-17",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 0,
+              "booking_rate_pct": 0
+            },
             {
               "date": "2026-12-16",
               "day_name": "Wednesday",
@@ -1867,13 +1874,6 @@
               "available_hours": 8,
               "booked_hours": 1.3,
               "booking_rate_pct": 16.3
-            },
-            {
-              "date": "2026-11-16",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 0.5,
-              "booking_rate_pct": 6.3
             }
           ]
         },
@@ -1884,6 +1884,13 @@
           "booking_rate_pct": 9.5,
           "max_capacity": 7,
           "days": [
+            {
+              "date": "2026-12-17",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 0,
+              "booking_rate_pct": 0
+            },
             {
               "date": "2026-12-16",
               "day_name": "Wednesday",
@@ -2023,13 +2030,6 @@
               "available_hours": 8,
               "booked_hours": 0,
               "booking_rate_pct": 0
-            },
-            {
-              "date": "2026-11-16",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
             }
           ]
         },
@@ -2040,6 +2040,13 @@
           "booking_rate_pct": 1.1,
           "max_capacity": 2,
           "days": [
+            {
+              "date": "2026-12-17",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 0,
+              "booking_rate_pct": 0
+            },
             {
               "date": "2026-12-16",
               "day_name": "Wednesday",
@@ -2179,13 +2186,6 @@
               "available_hours": 8,
               "booked_hours": 0,
               "booking_rate_pct": 0
-            },
-            {
-              "date": "2026-11-16",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
             }
           ]
         },
@@ -2196,6 +2196,13 @@
           "booking_rate_pct": 0.9,
           "max_capacity": 2,
           "days": [
+            {
+              "date": "2026-12-17",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 0,
+              "booking_rate_pct": 0
+            },
             {
               "date": "2026-12-16",
               "day_name": "Wednesday",
@@ -2335,13 +2342,6 @@
               "available_hours": 8,
               "booked_hours": 0,
               "booking_rate_pct": 0
-            },
-            {
-              "date": "2026-11-16",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
             }
           ]
         },
@@ -2352,6 +2352,13 @@
           "booking_rate_pct": 0,
           "max_capacity": 2,
           "days": [
+            {
+              "date": "2026-12-17",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 0,
+              "booking_rate_pct": 0
+            },
             {
               "date": "2026-12-16",
               "day_name": "Wednesday",
@@ -2488,13 +2495,6 @@
             {
               "date": "2026-11-17",
               "day_name": "Tuesday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
-            },
-            {
-              "date": "2026-11-16",
-              "day_name": "Monday",
               "available_hours": 8,
               "booked_hours": 0,
               "booking_rate_pct": 0
@@ -2514,6 +2514,13 @@
           "max_capacity": 6,
           "days": [
             {
+              "date": "2026-12-17",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 8,
+              "booking_rate_pct": 100
+            },
+            {
               "date": "2026-12-16",
               "day_name": "Wednesday",
               "available_hours": 8,
@@ -2656,13 +2663,6 @@
             {
               "date": "2026-11-17",
               "day_name": "Tuesday",
-              "available_hours": 8,
-              "booked_hours": 8,
-              "booking_rate_pct": 100
-            },
-            {
-              "date": "2026-11-16",
-              "day_name": "Monday",
               "available_hours": 8,
               "booked_hours": 8,
               "booking_rate_pct": 100
@@ -2677,6 +2677,13 @@
           "max_capacity": 8,
           "days": [
             {
+              "date": "2026-12-17",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 8,
+              "booking_rate_pct": 100
+            },
+            {
               "date": "2026-12-16",
               "day_name": "Wednesday",
               "available_hours": 8,
@@ -2819,13 +2826,6 @@
             {
               "date": "2026-11-17",
               "day_name": "Tuesday",
-              "available_hours": 8,
-              "booked_hours": 8,
-              "booking_rate_pct": 100
-            },
-            {
-              "date": "2026-11-16",
-              "day_name": "Monday",
               "available_hours": 8,
               "booked_hours": 8,
               "booking_rate_pct": 100
@@ -2840,6 +2840,13 @@
           "max_capacity": 12,
           "days": [
             {
+              "date": "2026-12-17",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 8,
+              "booking_rate_pct": 100
+            },
+            {
               "date": "2026-12-16",
               "day_name": "Wednesday",
               "available_hours": 8,
@@ -2985,23 +2992,23 @@
               "available_hours": 8,
               "booked_hours": 8,
               "booking_rate_pct": 100
-            },
-            {
-              "date": "2026-11-16",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 8,
-              "booking_rate_pct": 100
             }
           ]
         },
         {
           "room_name": "RMA2ALOE",
           "total_available_hours": 176,
-          "total_booked_hours": 75.50000000000001,
-          "booking_rate_pct": 42.9,
+          "total_booked_hours": 72.10000000000001,
+          "booking_rate_pct": 41,
           "max_capacity": 6,
           "days": [
+            {
+              "date": "2026-12-17",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 0,
+              "booking_rate_pct": 0
+            },
             {
               "date": "2026-12-16",
               "day_name": "Wednesday",
@@ -3148,23 +3155,23 @@
               "available_hours": 8,
               "booked_hours": 7.9,
               "booking_rate_pct": 98.8
-            },
-            {
-              "date": "2026-11-16",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 3.4,
-              "booking_rate_pct": 42.5
             }
           ]
         },
         {
           "room_name": "RMA1VESUVIO",
           "total_available_hours": 176,
-          "total_booked_hours": 69.3,
-          "booking_rate_pct": 39.4,
+          "total_booked_hours": 70.4,
+          "booking_rate_pct": 40,
           "max_capacity": 10,
           "days": [
+            {
+              "date": "2026-12-17",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 1.6,
+              "booking_rate_pct": 20
+            },
             {
               "date": "2026-12-16",
               "day_name": "Wednesday",
@@ -3311,23 +3318,23 @@
               "available_hours": 8,
               "booked_hours": 4.9,
               "booking_rate_pct": 61.3
-            },
-            {
-              "date": "2026-11-16",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 0.5,
-              "booking_rate_pct": 6.3
             }
           ]
         },
         {
           "room_name": "RMA1LIPARI",
           "total_available_hours": 176,
-          "total_booked_hours": 64.29999999999998,
-          "booking_rate_pct": 36.5,
+          "total_booked_hours": 62.69999999999999,
+          "booking_rate_pct": 35.6,
           "max_capacity": 6,
           "days": [
+            {
+              "date": "2026-12-17",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 1.4,
+              "booking_rate_pct": 17.5
+            },
             {
               "date": "2026-12-16",
               "day_name": "Wednesday",
@@ -3474,23 +3481,23 @@
               "available_hours": 8,
               "booked_hours": 2.4,
               "booking_rate_pct": 30
-            },
-            {
-              "date": "2026-11-16",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 3,
-              "booking_rate_pct": 37.5
             }
           ]
         },
         {
           "room_name": "RMA2AGAVE",
           "total_available_hours": 176,
-          "total_booked_hours": 62.999999999999986,
-          "booking_rate_pct": 35.8,
+          "total_booked_hours": 62.09999999999999,
+          "booking_rate_pct": 35.3,
           "max_capacity": 4,
           "days": [
+            {
+              "date": "2026-12-17",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 0.4,
+              "booking_rate_pct": 5
+            },
             {
               "date": "2026-12-16",
               "day_name": "Wednesday",
@@ -3637,512 +3644,23 @@
               "available_hours": 8,
               "booked_hours": 2.1,
               "booking_rate_pct": 26.3
-            },
-            {
-              "date": "2026-11-16",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 1.3,
-              "booking_rate_pct": 16.3
-            }
-          ]
-        },
-        {
-          "room_name": "RMA1VULCANO",
-          "total_available_hours": 176,
-          "total_booked_hours": 59.3,
-          "booking_rate_pct": 33.7,
-          "max_capacity": 6,
-          "days": [
-            {
-              "date": "2026-12-16",
-              "day_name": "Wednesday",
-              "available_hours": 8,
-              "booked_hours": 3.7,
-              "booking_rate_pct": 46.3
-            },
-            {
-              "date": "2026-12-15",
-              "day_name": "Tuesday",
-              "available_hours": 8,
-              "booked_hours": 6.2,
-              "booking_rate_pct": 77.5
-            },
-            {
-              "date": "2026-12-14",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
-            },
-            {
-              "date": "2026-12-11",
-              "day_name": "Friday",
-              "available_hours": 8,
-              "booked_hours": 2,
-              "booking_rate_pct": 25
-            },
-            {
-              "date": "2026-12-10",
-              "day_name": "Thursday",
-              "available_hours": 8,
-              "booked_hours": 1.5,
-              "booking_rate_pct": 18.8
-            },
-            {
-              "date": "2026-12-09",
-              "day_name": "Wednesday",
-              "available_hours": 8,
-              "booked_hours": 2.4,
-              "booking_rate_pct": 30
-            },
-            {
-              "date": "2026-12-07",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
-            },
-            {
-              "date": "2026-12-04",
-              "day_name": "Friday",
-              "available_hours": 8,
-              "booked_hours": 1.9,
-              "booking_rate_pct": 23.8
-            },
-            {
-              "date": "2026-12-03",
-              "day_name": "Thursday",
-              "available_hours": 8,
-              "booked_hours": 0.9,
-              "booking_rate_pct": 11.3
-            },
-            {
-              "date": "2026-12-02",
-              "day_name": "Wednesday",
-              "available_hours": 8,
-              "booked_hours": 5,
-              "booking_rate_pct": 62.5
-            },
-            {
-              "date": "2026-12-01",
-              "day_name": "Tuesday",
-              "available_hours": 8,
-              "booked_hours": 4.3,
-              "booking_rate_pct": 53.8
-            },
-            {
-              "date": "2026-11-30",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 3.6,
-              "booking_rate_pct": 45
-            },
-            {
-              "date": "2026-11-27",
-              "day_name": "Friday",
-              "available_hours": 8,
-              "booked_hours": 1,
-              "booking_rate_pct": 12.5
-            },
-            {
-              "date": "2026-11-26",
-              "day_name": "Thursday",
-              "available_hours": 8,
-              "booked_hours": 2.8,
-              "booking_rate_pct": 35
-            },
-            {
-              "date": "2026-11-25",
-              "day_name": "Wednesday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
-            },
-            {
-              "date": "2026-11-24",
-              "day_name": "Tuesday",
-              "available_hours": 8,
-              "booked_hours": 3.6,
-              "booking_rate_pct": 45
-            },
-            {
-              "date": "2026-11-23",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 4.8,
-              "booking_rate_pct": 60
-            },
-            {
-              "date": "2026-11-20",
-              "day_name": "Friday",
-              "available_hours": 8,
-              "booked_hours": 2.6,
-              "booking_rate_pct": 32.5
-            },
-            {
-              "date": "2026-11-19",
-              "day_name": "Thursday",
-              "available_hours": 8,
-              "booked_hours": 0.4,
-              "booking_rate_pct": 5
-            },
-            {
-              "date": "2026-11-18",
-              "day_name": "Wednesday",
-              "available_hours": 8,
-              "booked_hours": 5.2,
-              "booking_rate_pct": 65
-            },
-            {
-              "date": "2026-11-17",
-              "day_name": "Tuesday",
-              "available_hours": 8,
-              "booked_hours": 4.9,
-              "booking_rate_pct": 61.3
-            },
-            {
-              "date": "2026-11-16",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 2.5,
-              "booking_rate_pct": 31.3
-            }
-          ]
-        },
-        {
-          "room_name": "RMA2MARANTA",
-          "total_available_hours": 176,
-          "total_booked_hours": 58.499999999999986,
-          "booking_rate_pct": 33.2,
-          "max_capacity": 6,
-          "days": [
-            {
-              "date": "2026-12-16",
-              "day_name": "Wednesday",
-              "available_hours": 8,
-              "booked_hours": 2.9,
-              "booking_rate_pct": 36.3
-            },
-            {
-              "date": "2026-12-15",
-              "day_name": "Tuesday",
-              "available_hours": 8,
-              "booked_hours": 4,
-              "booking_rate_pct": 50
-            },
-            {
-              "date": "2026-12-14",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 3.5,
-              "booking_rate_pct": 43.8
-            },
-            {
-              "date": "2026-12-11",
-              "day_name": "Friday",
-              "available_hours": 8,
-              "booked_hours": 1.5,
-              "booking_rate_pct": 18.8
-            },
-            {
-              "date": "2026-12-10",
-              "day_name": "Thursday",
-              "available_hours": 8,
-              "booked_hours": 4.4,
-              "booking_rate_pct": 55
-            },
-            {
-              "date": "2026-12-09",
-              "day_name": "Wednesday",
-              "available_hours": 8,
-              "booked_hours": 3,
-              "booking_rate_pct": 37.5
-            },
-            {
-              "date": "2026-12-07",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
-            },
-            {
-              "date": "2026-12-04",
-              "day_name": "Friday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
-            },
-            {
-              "date": "2026-12-03",
-              "day_name": "Thursday",
-              "available_hours": 8,
-              "booked_hours": 2.2,
-              "booking_rate_pct": 27.5
-            },
-            {
-              "date": "2026-12-02",
-              "day_name": "Wednesday",
-              "available_hours": 8,
-              "booked_hours": 4.9,
-              "booking_rate_pct": 61.3
-            },
-            {
-              "date": "2026-12-01",
-              "day_name": "Tuesday",
-              "available_hours": 8,
-              "booked_hours": 3.4,
-              "booking_rate_pct": 42.5
-            },
-            {
-              "date": "2026-11-30",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 4.3,
-              "booking_rate_pct": 53.8
-            },
-            {
-              "date": "2026-11-27",
-              "day_name": "Friday",
-              "available_hours": 8,
-              "booked_hours": 0.5,
-              "booking_rate_pct": 6.3
-            },
-            {
-              "date": "2026-11-26",
-              "day_name": "Thursday",
-              "available_hours": 8,
-              "booked_hours": 5,
-              "booking_rate_pct": 62.5
-            },
-            {
-              "date": "2026-11-25",
-              "day_name": "Wednesday",
-              "available_hours": 8,
-              "booked_hours": 2.5,
-              "booking_rate_pct": 31.3
-            },
-            {
-              "date": "2026-11-24",
-              "day_name": "Tuesday",
-              "available_hours": 8,
-              "booked_hours": 2.8,
-              "booking_rate_pct": 35
-            },
-            {
-              "date": "2026-11-23",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
-            },
-            {
-              "date": "2026-11-20",
-              "day_name": "Friday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
-            },
-            {
-              "date": "2026-11-19",
-              "day_name": "Thursday",
-              "available_hours": 8,
-              "booked_hours": 1.5,
-              "booking_rate_pct": 18.8
-            },
-            {
-              "date": "2026-11-18",
-              "day_name": "Wednesday",
-              "available_hours": 8,
-              "booked_hours": 4.3,
-              "booking_rate_pct": 53.8
-            },
-            {
-              "date": "2026-11-17",
-              "day_name": "Tuesday",
-              "available_hours": 8,
-              "booked_hours": 2.9,
-              "booking_rate_pct": 36.3
-            },
-            {
-              "date": "2026-11-16",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 4.9,
-              "booking_rate_pct": 61.3
-            }
-          ]
-        },
-        {
-          "room_name": "RMA2EDERA",
-          "total_available_hours": 176,
-          "total_booked_hours": 56.29999999999999,
-          "booking_rate_pct": 32,
-          "max_capacity": 25,
-          "days": [
-            {
-              "date": "2026-12-16",
-              "day_name": "Wednesday",
-              "available_hours": 8,
-              "booked_hours": 8,
-              "booking_rate_pct": 100
-            },
-            {
-              "date": "2026-12-15",
-              "day_name": "Tuesday",
-              "available_hours": 8,
-              "booked_hours": 8,
-              "booking_rate_pct": 100
-            },
-            {
-              "date": "2026-12-14",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 1.9,
-              "booking_rate_pct": 23.8
-            },
-            {
-              "date": "2026-12-11",
-              "day_name": "Friday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
-            },
-            {
-              "date": "2026-12-10",
-              "day_name": "Thursday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
-            },
-            {
-              "date": "2026-12-09",
-              "day_name": "Wednesday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
-            },
-            {
-              "date": "2026-12-07",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
-            },
-            {
-              "date": "2026-12-04",
-              "day_name": "Friday",
-              "available_hours": 8,
-              "booked_hours": 2,
-              "booking_rate_pct": 25
-            },
-            {
-              "date": "2026-12-03",
-              "day_name": "Thursday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
-            },
-            {
-              "date": "2026-12-02",
-              "day_name": "Wednesday",
-              "available_hours": 8,
-              "booked_hours": 8,
-              "booking_rate_pct": 100
-            },
-            {
-              "date": "2026-12-01",
-              "day_name": "Tuesday",
-              "available_hours": 8,
-              "booked_hours": 8,
-              "booking_rate_pct": 100
-            },
-            {
-              "date": "2026-11-30",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 3.8,
-              "booking_rate_pct": 47.5
-            },
-            {
-              "date": "2026-11-27",
-              "day_name": "Friday",
-              "available_hours": 8,
-              "booked_hours": 2,
-              "booking_rate_pct": 25
-            },
-            {
-              "date": "2026-11-26",
-              "day_name": "Thursday",
-              "available_hours": 8,
-              "booked_hours": 3.5,
-              "booking_rate_pct": 43.8
-            },
-            {
-              "date": "2026-11-25",
-              "day_name": "Wednesday",
-              "available_hours": 8,
-              "booked_hours": 2.3,
-              "booking_rate_pct": 28.8
-            },
-            {
-              "date": "2026-11-24",
-              "day_name": "Tuesday",
-              "available_hours": 8,
-              "booked_hours": 1.5,
-              "booking_rate_pct": 18.8
-            },
-            {
-              "date": "2026-11-23",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
-            },
-            {
-              "date": "2026-11-20",
-              "day_name": "Friday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
-            },
-            {
-              "date": "2026-11-19",
-              "day_name": "Thursday",
-              "available_hours": 8,
-              "booked_hours": 1,
-              "booking_rate_pct": 12.5
-            },
-            {
-              "date": "2026-11-18",
-              "day_name": "Wednesday",
-              "available_hours": 8,
-              "booked_hours": 4.5,
-              "booking_rate_pct": 56.3
-            },
-            {
-              "date": "2026-11-17",
-              "day_name": "Tuesday",
-              "available_hours": 8,
-              "booked_hours": 0.8,
-              "booking_rate_pct": 10
-            },
-            {
-              "date": "2026-11-16",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 1,
-              "booking_rate_pct": 12.5
             }
           ]
         },
         {
           "room_name": "RMA1ETNA",
           "total_available_hours": 176,
-          "total_booked_hours": 54.4,
-          "booking_rate_pct": 30.9,
+          "total_booked_hours": 57.8,
+          "booking_rate_pct": 32.8,
           "max_capacity": 10,
           "days": [
+            {
+              "date": "2026-12-17",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 5.4,
+              "booking_rate_pct": 67.5
+            },
             {
               "date": "2026-12-16",
               "day_name": "Wednesday",
@@ -4289,29 +3807,192 @@
               "available_hours": 8,
               "booked_hours": 3.7,
               "booking_rate_pct": 46.3
-            },
-            {
-              "date": "2026-11-16",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 2,
-              "booking_rate_pct": 25
             }
           ]
         },
         {
-          "room_name": "RMA2FELCE",
+          "room_name": "RMA1VULCANO",
           "total_available_hours": 176,
-          "total_booked_hours": 53.099999999999994,
-          "booking_rate_pct": 30.2,
-          "max_capacity": 10,
+          "total_booked_hours": 57.599999999999994,
+          "booking_rate_pct": 32.7,
+          "max_capacity": 6,
           "days": [
+            {
+              "date": "2026-12-17",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 0.8,
+              "booking_rate_pct": 10
+            },
             {
               "date": "2026-12-16",
               "day_name": "Wednesday",
               "available_hours": 8,
-              "booked_hours": 8,
-              "booking_rate_pct": 100
+              "booked_hours": 3.7,
+              "booking_rate_pct": 46.3
+            },
+            {
+              "date": "2026-12-15",
+              "day_name": "Tuesday",
+              "available_hours": 8,
+              "booked_hours": 6.2,
+              "booking_rate_pct": 77.5
+            },
+            {
+              "date": "2026-12-14",
+              "day_name": "Monday",
+              "available_hours": 8,
+              "booked_hours": 0,
+              "booking_rate_pct": 0
+            },
+            {
+              "date": "2026-12-11",
+              "day_name": "Friday",
+              "available_hours": 8,
+              "booked_hours": 2,
+              "booking_rate_pct": 25
+            },
+            {
+              "date": "2026-12-10",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 1.5,
+              "booking_rate_pct": 18.8
+            },
+            {
+              "date": "2026-12-09",
+              "day_name": "Wednesday",
+              "available_hours": 8,
+              "booked_hours": 2.4,
+              "booking_rate_pct": 30
+            },
+            {
+              "date": "2026-12-07",
+              "day_name": "Monday",
+              "available_hours": 8,
+              "booked_hours": 0,
+              "booking_rate_pct": 0
+            },
+            {
+              "date": "2026-12-04",
+              "day_name": "Friday",
+              "available_hours": 8,
+              "booked_hours": 1.9,
+              "booking_rate_pct": 23.8
+            },
+            {
+              "date": "2026-12-03",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 0.9,
+              "booking_rate_pct": 11.3
+            },
+            {
+              "date": "2026-12-02",
+              "day_name": "Wednesday",
+              "available_hours": 8,
+              "booked_hours": 5,
+              "booking_rate_pct": 62.5
+            },
+            {
+              "date": "2026-12-01",
+              "day_name": "Tuesday",
+              "available_hours": 8,
+              "booked_hours": 4.3,
+              "booking_rate_pct": 53.8
+            },
+            {
+              "date": "2026-11-30",
+              "day_name": "Monday",
+              "available_hours": 8,
+              "booked_hours": 3.6,
+              "booking_rate_pct": 45
+            },
+            {
+              "date": "2026-11-27",
+              "day_name": "Friday",
+              "available_hours": 8,
+              "booked_hours": 1,
+              "booking_rate_pct": 12.5
+            },
+            {
+              "date": "2026-11-26",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 2.8,
+              "booking_rate_pct": 35
+            },
+            {
+              "date": "2026-11-25",
+              "day_name": "Wednesday",
+              "available_hours": 8,
+              "booked_hours": 0,
+              "booking_rate_pct": 0
+            },
+            {
+              "date": "2026-11-24",
+              "day_name": "Tuesday",
+              "available_hours": 8,
+              "booked_hours": 3.6,
+              "booking_rate_pct": 45
+            },
+            {
+              "date": "2026-11-23",
+              "day_name": "Monday",
+              "available_hours": 8,
+              "booked_hours": 4.8,
+              "booking_rate_pct": 60
+            },
+            {
+              "date": "2026-11-20",
+              "day_name": "Friday",
+              "available_hours": 8,
+              "booked_hours": 2.6,
+              "booking_rate_pct": 32.5
+            },
+            {
+              "date": "2026-11-19",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 0.4,
+              "booking_rate_pct": 5
+            },
+            {
+              "date": "2026-11-18",
+              "day_name": "Wednesday",
+              "available_hours": 8,
+              "booked_hours": 5.2,
+              "booking_rate_pct": 65
+            },
+            {
+              "date": "2026-11-17",
+              "day_name": "Tuesday",
+              "available_hours": 8,
+              "booked_hours": 4.9,
+              "booking_rate_pct": 61.3
+            }
+          ]
+        },
+        {
+          "room_name": "RMA2MARANTA",
+          "total_available_hours": 176,
+          "total_booked_hours": 56.79999999999999,
+          "booking_rate_pct": 32.3,
+          "max_capacity": 6,
+          "days": [
+            {
+              "date": "2026-12-17",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 3.2,
+              "booking_rate_pct": 40
+            },
+            {
+              "date": "2026-12-16",
+              "day_name": "Wednesday",
+              "available_hours": 8,
+              "booked_hours": 2.9,
+              "booking_rate_pct": 36.3
             },
             {
               "date": "2026-12-15",
@@ -4324,355 +4005,29 @@
               "date": "2026-12-14",
               "day_name": "Monday",
               "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
-            },
-            {
-              "date": "2026-12-11",
-              "day_name": "Friday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
-            },
-            {
-              "date": "2026-12-10",
-              "day_name": "Thursday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
-            },
-            {
-              "date": "2026-12-09",
-              "day_name": "Wednesday",
-              "available_hours": 8,
-              "booked_hours": 2,
-              "booking_rate_pct": 25
-            },
-            {
-              "date": "2026-12-07",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
-            },
-            {
-              "date": "2026-12-04",
-              "day_name": "Friday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
-            },
-            {
-              "date": "2026-12-03",
-              "day_name": "Thursday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
-            },
-            {
-              "date": "2026-12-02",
-              "day_name": "Wednesday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
-            },
-            {
-              "date": "2026-12-01",
-              "day_name": "Tuesday",
-              "available_hours": 8,
-              "booked_hours": 4.4,
-              "booking_rate_pct": 55
-            },
-            {
-              "date": "2026-11-30",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 2.8,
-              "booking_rate_pct": 35
-            },
-            {
-              "date": "2026-11-27",
-              "day_name": "Friday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
-            },
-            {
-              "date": "2026-11-26",
-              "day_name": "Thursday",
-              "available_hours": 8,
               "booked_hours": 3.5,
               "booking_rate_pct": 43.8
             },
             {
-              "date": "2026-11-25",
-              "day_name": "Wednesday",
-              "available_hours": 8,
-              "booked_hours": 0.6,
-              "booking_rate_pct": 7.5
-            },
-            {
-              "date": "2026-11-24",
-              "day_name": "Tuesday",
-              "available_hours": 8,
-              "booked_hours": 8,
-              "booking_rate_pct": 100
-            },
-            {
-              "date": "2026-11-23",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 8,
-              "booking_rate_pct": 100
-            },
-            {
-              "date": "2026-11-20",
-              "day_name": "Friday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
-            },
-            {
-              "date": "2026-11-19",
-              "day_name": "Thursday",
-              "available_hours": 8,
-              "booked_hours": 5.5,
-              "booking_rate_pct": 68.8
-            },
-            {
-              "date": "2026-11-18",
-              "day_name": "Wednesday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
-            },
-            {
-              "date": "2026-11-17",
-              "day_name": "Tuesday",
-              "available_hours": 8,
-              "booked_hours": 1.8,
-              "booking_rate_pct": 22.5
-            },
-            {
-              "date": "2026-11-16",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 4.5,
-              "booking_rate_pct": 56.3
-            }
-          ]
-        },
-        {
-          "room_name": "RMA2SANSEVERIA",
-          "total_available_hours": 176,
-          "total_booked_hours": 51.39999999999999,
-          "booking_rate_pct": 29.2,
-          "max_capacity": 6,
-          "days": [
-            {
-              "date": "2026-12-16",
-              "day_name": "Wednesday",
-              "available_hours": 8,
-              "booked_hours": 0.9,
-              "booking_rate_pct": 11.3
-            },
-            {
-              "date": "2026-12-15",
-              "day_name": "Tuesday",
-              "available_hours": 8,
-              "booked_hours": 2.8,
-              "booking_rate_pct": 35
-            },
-            {
-              "date": "2026-12-14",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 4.4,
-              "booking_rate_pct": 55
-            },
-            {
               "date": "2026-12-11",
               "day_name": "Friday",
-              "available_hours": 8,
-              "booked_hours": 0.9,
-              "booking_rate_pct": 11.3
-            },
-            {
-              "date": "2026-12-10",
-              "day_name": "Thursday",
-              "available_hours": 8,
-              "booked_hours": 7.5,
-              "booking_rate_pct": 93.8
-            },
-            {
-              "date": "2026-12-09",
-              "day_name": "Wednesday",
-              "available_hours": 8,
-              "booked_hours": 2.4,
-              "booking_rate_pct": 30
-            },
-            {
-              "date": "2026-12-07",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
-            },
-            {
-              "date": "2026-12-04",
-              "day_name": "Friday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
-            },
-            {
-              "date": "2026-12-03",
-              "day_name": "Thursday",
-              "available_hours": 8,
-              "booked_hours": 5.2,
-              "booking_rate_pct": 65
-            },
-            {
-              "date": "2026-12-02",
-              "day_name": "Wednesday",
-              "available_hours": 8,
-              "booked_hours": 1.9,
-              "booking_rate_pct": 23.8
-            },
-            {
-              "date": "2026-12-01",
-              "day_name": "Tuesday",
-              "available_hours": 8,
-              "booked_hours": 3.3,
-              "booking_rate_pct": 41.3
-            },
-            {
-              "date": "2026-11-30",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 2.8,
-              "booking_rate_pct": 35
-            },
-            {
-              "date": "2026-11-27",
-              "day_name": "Friday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
-            },
-            {
-              "date": "2026-11-26",
-              "day_name": "Thursday",
-              "available_hours": 8,
-              "booked_hours": 2.5,
-              "booking_rate_pct": 31.3
-            },
-            {
-              "date": "2026-11-25",
-              "day_name": "Wednesday",
-              "available_hours": 8,
-              "booked_hours": 3.8,
-              "booking_rate_pct": 47.5
-            },
-            {
-              "date": "2026-11-24",
-              "day_name": "Tuesday",
-              "available_hours": 8,
-              "booked_hours": 1.8,
-              "booking_rate_pct": 22.5
-            },
-            {
-              "date": "2026-11-23",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
-            },
-            {
-              "date": "2026-11-20",
-              "day_name": "Friday",
-              "available_hours": 8,
-              "booked_hours": 0.5,
-              "booking_rate_pct": 6.3
-            },
-            {
-              "date": "2026-11-19",
-              "day_name": "Thursday",
-              "available_hours": 8,
-              "booked_hours": 3.7,
-              "booking_rate_pct": 46.3
-            },
-            {
-              "date": "2026-11-18",
-              "day_name": "Wednesday",
-              "available_hours": 8,
-              "booked_hours": 1.9,
-              "booking_rate_pct": 23.8
-            },
-            {
-              "date": "2026-11-17",
-              "day_name": "Tuesday",
               "available_hours": 8,
               "booked_hours": 1.5,
               "booking_rate_pct": 18.8
             },
             {
-              "date": "2026-11-16",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 3.6,
-              "booking_rate_pct": 45
-            }
-          ]
-        },
-        {
-          "room_name": "RMA3ADRIATICO",
-          "total_available_hours": 176,
-          "total_booked_hours": 47.1,
-          "booking_rate_pct": 26.8,
-          "max_capacity": 6,
-          "days": [
-            {
-              "date": "2026-12-16",
-              "day_name": "Wednesday",
-              "available_hours": 8,
-              "booked_hours": 1.9,
-              "booking_rate_pct": 23.8
-            },
-            {
-              "date": "2026-12-15",
-              "day_name": "Tuesday",
-              "available_hours": 8,
-              "booked_hours": 2.4,
-              "booking_rate_pct": 30
-            },
-            {
-              "date": "2026-12-14",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 2,
-              "booking_rate_pct": 25
-            },
-            {
-              "date": "2026-12-11",
-              "day_name": "Friday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
-            },
-            {
               "date": "2026-12-10",
               "day_name": "Thursday",
               "available_hours": 8,
-              "booked_hours": 2,
-              "booking_rate_pct": 25
+              "booked_hours": 4.4,
+              "booking_rate_pct": 55
             },
             {
               "date": "2026-12-09",
               "day_name": "Wednesday",
               "available_hours": 8,
-              "booked_hours": 1.4,
-              "booking_rate_pct": 17.5
+              "booked_hours": 3,
+              "booking_rate_pct": 37.5
             },
             {
               "date": "2026-12-07",
@@ -4685,22 +4040,22 @@
               "date": "2026-12-04",
               "day_name": "Friday",
               "available_hours": 8,
-              "booked_hours": 0.8,
-              "booking_rate_pct": 10
+              "booked_hours": 0,
+              "booking_rate_pct": 0
             },
             {
               "date": "2026-12-03",
               "day_name": "Thursday",
               "available_hours": 8,
-              "booked_hours": 0.4,
-              "booking_rate_pct": 5
+              "booked_hours": 2.2,
+              "booking_rate_pct": 27.5
             },
             {
               "date": "2026-12-02",
               "day_name": "Wednesday",
               "available_hours": 8,
-              "booked_hours": 2.9,
-              "booking_rate_pct": 36.3
+              "booked_hours": 4.9,
+              "booking_rate_pct": 61.3
             },
             {
               "date": "2026-12-01",
@@ -4713,8 +4068,8 @@
               "date": "2026-11-30",
               "day_name": "Monday",
               "available_hours": 8,
-              "booked_hours": 2,
-              "booking_rate_pct": 25
+              "booked_hours": 4.3,
+              "booking_rate_pct": 53.8
             },
             {
               "date": "2026-11-27",
@@ -4727,115 +4082,115 @@
               "date": "2026-11-26",
               "day_name": "Thursday",
               "available_hours": 8,
-              "booked_hours": 2.9,
-              "booking_rate_pct": 36.3
+              "booked_hours": 5,
+              "booking_rate_pct": 62.5
             },
             {
               "date": "2026-11-25",
               "day_name": "Wednesday",
               "available_hours": 8,
-              "booked_hours": 2.4,
-              "booking_rate_pct": 30
+              "booked_hours": 2.5,
+              "booking_rate_pct": 31.3
             },
             {
               "date": "2026-11-24",
               "day_name": "Tuesday",
               "available_hours": 8,
-              "booked_hours": 1.3,
-              "booking_rate_pct": 16.3
+              "booked_hours": 2.8,
+              "booking_rate_pct": 35
             },
             {
               "date": "2026-11-23",
               "day_name": "Monday",
               "available_hours": 8,
-              "booked_hours": 1.5,
-              "booking_rate_pct": 18.8
+              "booked_hours": 0,
+              "booking_rate_pct": 0
             },
             {
               "date": "2026-11-20",
               "day_name": "Friday",
               "available_hours": 8,
-              "booked_hours": 1.4,
-              "booking_rate_pct": 17.5
+              "booked_hours": 0,
+              "booking_rate_pct": 0
             },
             {
               "date": "2026-11-19",
               "day_name": "Thursday",
               "available_hours": 8,
-              "booked_hours": 5.4,
-              "booking_rate_pct": 67.5
+              "booked_hours": 1.5,
+              "booking_rate_pct": 18.8
             },
             {
               "date": "2026-11-18",
               "day_name": "Wednesday",
               "available_hours": 8,
-              "booked_hours": 5,
-              "booking_rate_pct": 62.5
+              "booked_hours": 4.3,
+              "booking_rate_pct": 53.8
             },
             {
               "date": "2026-11-17",
               "day_name": "Tuesday",
               "available_hours": 8,
-              "booked_hours": 2.5,
-              "booking_rate_pct": 31.3
-            },
-            {
-              "date": "2026-11-16",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 5,
-              "booking_rate_pct": 62.5
+              "booked_hours": 2.9,
+              "booking_rate_pct": 36.3
             }
           ]
         },
         {
-          "room_name": "RMA3CREATIVEHUB",
+          "room_name": "RMA2EDERA",
           "total_available_hours": 176,
-          "total_booked_hours": 46.89999999999999,
-          "booking_rate_pct": 26.6,
-          "max_capacity": 8,
+          "total_booked_hours": 55.29999999999999,
+          "booking_rate_pct": 31.4,
+          "max_capacity": 25,
           "days": [
+            {
+              "date": "2026-12-17",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 0,
+              "booking_rate_pct": 0
+            },
             {
               "date": "2026-12-16",
               "day_name": "Wednesday",
               "available_hours": 8,
-              "booked_hours": 1,
-              "booking_rate_pct": 12.5
+              "booked_hours": 8,
+              "booking_rate_pct": 100
             },
             {
               "date": "2026-12-15",
               "day_name": "Tuesday",
               "available_hours": 8,
-              "booked_hours": 2.5,
-              "booking_rate_pct": 31.3
+              "booked_hours": 8,
+              "booking_rate_pct": 100
             },
             {
               "date": "2026-12-14",
               "day_name": "Monday",
               "available_hours": 8,
-              "booked_hours": 4,
-              "booking_rate_pct": 50
+              "booked_hours": 1.9,
+              "booking_rate_pct": 23.8
             },
             {
               "date": "2026-12-11",
               "day_name": "Friday",
               "available_hours": 8,
-              "booked_hours": 1.4,
-              "booking_rate_pct": 17.5
+              "booked_hours": 0,
+              "booking_rate_pct": 0
             },
             {
               "date": "2026-12-10",
               "day_name": "Thursday",
               "available_hours": 8,
-              "booked_hours": 2.9,
-              "booking_rate_pct": 36.3
+              "booked_hours": 0,
+              "booking_rate_pct": 0
             },
             {
               "date": "2026-12-09",
               "day_name": "Wednesday",
               "available_hours": 8,
-              "booked_hours": 2.9,
-              "booking_rate_pct": 36.3
+              "booked_hours": 0,
+              "booking_rate_pct": 0
             },
             {
               "date": "2026-12-07",
@@ -4848,116 +4203,116 @@
               "date": "2026-12-04",
               "day_name": "Friday",
               "available_hours": 8,
-              "booked_hours": 1.4,
-              "booking_rate_pct": 17.5
+              "booked_hours": 2,
+              "booking_rate_pct": 25
             },
             {
               "date": "2026-12-03",
               "day_name": "Thursday",
               "available_hours": 8,
-              "booked_hours": 3,
-              "booking_rate_pct": 37.5
+              "booked_hours": 0,
+              "booking_rate_pct": 0
             },
             {
               "date": "2026-12-02",
               "day_name": "Wednesday",
               "available_hours": 8,
-              "booked_hours": 4,
-              "booking_rate_pct": 50
+              "booked_hours": 8,
+              "booking_rate_pct": 100
             },
             {
               "date": "2026-12-01",
               "day_name": "Tuesday",
               "available_hours": 8,
-              "booked_hours": 2,
-              "booking_rate_pct": 25
+              "booked_hours": 8,
+              "booking_rate_pct": 100
             },
             {
               "date": "2026-11-30",
               "day_name": "Monday",
               "available_hours": 8,
-              "booked_hours": 0.9,
-              "booking_rate_pct": 11.3
+              "booked_hours": 3.8,
+              "booking_rate_pct": 47.5
             },
             {
               "date": "2026-11-27",
               "day_name": "Friday",
               "available_hours": 8,
-              "booked_hours": 0.4,
-              "booking_rate_pct": 5
+              "booked_hours": 2,
+              "booking_rate_pct": 25
             },
             {
               "date": "2026-11-26",
               "day_name": "Thursday",
               "available_hours": 8,
-              "booked_hours": 2.9,
-              "booking_rate_pct": 36.3
+              "booked_hours": 3.5,
+              "booking_rate_pct": 43.8
             },
             {
               "date": "2026-11-25",
               "day_name": "Wednesday",
               "available_hours": 8,
-              "booked_hours": 1.9,
-              "booking_rate_pct": 23.8
+              "booked_hours": 2.3,
+              "booking_rate_pct": 28.8
             },
             {
               "date": "2026-11-24",
               "day_name": "Tuesday",
               "available_hours": 8,
-              "booked_hours": 2,
-              "booking_rate_pct": 25
+              "booked_hours": 1.5,
+              "booking_rate_pct": 18.8
             },
             {
               "date": "2026-11-23",
               "day_name": "Monday",
               "available_hours": 8,
-              "booked_hours": 4.4,
-              "booking_rate_pct": 55
+              "booked_hours": 0,
+              "booking_rate_pct": 0
             },
             {
               "date": "2026-11-20",
               "day_name": "Friday",
               "available_hours": 8,
-              "booked_hours": 1,
-              "booking_rate_pct": 12.5
+              "booked_hours": 0,
+              "booking_rate_pct": 0
             },
             {
               "date": "2026-11-19",
               "day_name": "Thursday",
               "available_hours": 8,
-              "booked_hours": 3.8,
-              "booking_rate_pct": 47.5
+              "booked_hours": 1,
+              "booking_rate_pct": 12.5
             },
             {
               "date": "2026-11-18",
               "day_name": "Wednesday",
               "available_hours": 8,
-              "booked_hours": 0.4,
-              "booking_rate_pct": 5
+              "booked_hours": 4.5,
+              "booking_rate_pct": 56.3
             },
             {
               "date": "2026-11-17",
               "day_name": "Tuesday",
               "available_hours": 8,
-              "booked_hours": 2.2,
-              "booking_rate_pct": 27.5
-            },
-            {
-              "date": "2026-11-16",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 1.9,
-              "booking_rate_pct": 23.8
+              "booked_hours": 0.8,
+              "booking_rate_pct": 10
             }
           ]
         },
         {
           "room_name": "RMA2BAMBU",
           "total_available_hours": 176,
-          "total_booked_hours": 46.3,
-          "booking_rate_pct": 26.3,
+          "total_booked_hours": 52.39999999999999,
+          "booking_rate_pct": 29.8,
           "max_capacity": 4,
           "days": [
+            {
+              "date": "2026-12-17",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 8,
+              "booking_rate_pct": 100
+            },
             {
               "date": "2026-12-16",
               "day_name": "Wednesday",
@@ -5104,23 +4459,675 @@
               "available_hours": 8,
               "booked_hours": 1.5,
               "booking_rate_pct": 18.8
+            }
+          ]
+        },
+        {
+          "room_name": "RMA2SANSEVERIA",
+          "total_available_hours": 176,
+          "total_booked_hours": 49.79999999999999,
+          "booking_rate_pct": 28.3,
+          "max_capacity": 6,
+          "days": [
+            {
+              "date": "2026-12-17",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 2,
+              "booking_rate_pct": 25
             },
             {
-              "date": "2026-11-16",
+              "date": "2026-12-16",
+              "day_name": "Wednesday",
+              "available_hours": 8,
+              "booked_hours": 0.9,
+              "booking_rate_pct": 11.3
+            },
+            {
+              "date": "2026-12-15",
+              "day_name": "Tuesday",
+              "available_hours": 8,
+              "booked_hours": 2.8,
+              "booking_rate_pct": 35
+            },
+            {
+              "date": "2026-12-14",
               "day_name": "Monday",
+              "available_hours": 8,
+              "booked_hours": 4.4,
+              "booking_rate_pct": 55
+            },
+            {
+              "date": "2026-12-11",
+              "day_name": "Friday",
+              "available_hours": 8,
+              "booked_hours": 0.9,
+              "booking_rate_pct": 11.3
+            },
+            {
+              "date": "2026-12-10",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 7.5,
+              "booking_rate_pct": 93.8
+            },
+            {
+              "date": "2026-12-09",
+              "day_name": "Wednesday",
+              "available_hours": 8,
+              "booked_hours": 2.4,
+              "booking_rate_pct": 30
+            },
+            {
+              "date": "2026-12-07",
+              "day_name": "Monday",
+              "available_hours": 8,
+              "booked_hours": 0,
+              "booking_rate_pct": 0
+            },
+            {
+              "date": "2026-12-04",
+              "day_name": "Friday",
+              "available_hours": 8,
+              "booked_hours": 0,
+              "booking_rate_pct": 0
+            },
+            {
+              "date": "2026-12-03",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 5.2,
+              "booking_rate_pct": 65
+            },
+            {
+              "date": "2026-12-02",
+              "day_name": "Wednesday",
               "available_hours": 8,
               "booked_hours": 1.9,
               "booking_rate_pct": 23.8
+            },
+            {
+              "date": "2026-12-01",
+              "day_name": "Tuesday",
+              "available_hours": 8,
+              "booked_hours": 3.3,
+              "booking_rate_pct": 41.3
+            },
+            {
+              "date": "2026-11-30",
+              "day_name": "Monday",
+              "available_hours": 8,
+              "booked_hours": 2.8,
+              "booking_rate_pct": 35
+            },
+            {
+              "date": "2026-11-27",
+              "day_name": "Friday",
+              "available_hours": 8,
+              "booked_hours": 0,
+              "booking_rate_pct": 0
+            },
+            {
+              "date": "2026-11-26",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 2.5,
+              "booking_rate_pct": 31.3
+            },
+            {
+              "date": "2026-11-25",
+              "day_name": "Wednesday",
+              "available_hours": 8,
+              "booked_hours": 3.8,
+              "booking_rate_pct": 47.5
+            },
+            {
+              "date": "2026-11-24",
+              "day_name": "Tuesday",
+              "available_hours": 8,
+              "booked_hours": 1.8,
+              "booking_rate_pct": 22.5
+            },
+            {
+              "date": "2026-11-23",
+              "day_name": "Monday",
+              "available_hours": 8,
+              "booked_hours": 0,
+              "booking_rate_pct": 0
+            },
+            {
+              "date": "2026-11-20",
+              "day_name": "Friday",
+              "available_hours": 8,
+              "booked_hours": 0.5,
+              "booking_rate_pct": 6.3
+            },
+            {
+              "date": "2026-11-19",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 3.7,
+              "booking_rate_pct": 46.3
+            },
+            {
+              "date": "2026-11-18",
+              "day_name": "Wednesday",
+              "available_hours": 8,
+              "booked_hours": 1.9,
+              "booking_rate_pct": 23.8
+            },
+            {
+              "date": "2026-11-17",
+              "day_name": "Tuesday",
+              "available_hours": 8,
+              "booked_hours": 1.5,
+              "booking_rate_pct": 18.8
+            }
+          ]
+        },
+        {
+          "room_name": "RMA2FELCE",
+          "total_available_hours": 176,
+          "total_booked_hours": 48.599999999999994,
+          "booking_rate_pct": 27.6,
+          "max_capacity": 10,
+          "days": [
+            {
+              "date": "2026-12-17",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 0,
+              "booking_rate_pct": 0
+            },
+            {
+              "date": "2026-12-16",
+              "day_name": "Wednesday",
+              "available_hours": 8,
+              "booked_hours": 8,
+              "booking_rate_pct": 100
+            },
+            {
+              "date": "2026-12-15",
+              "day_name": "Tuesday",
+              "available_hours": 8,
+              "booked_hours": 4,
+              "booking_rate_pct": 50
+            },
+            {
+              "date": "2026-12-14",
+              "day_name": "Monday",
+              "available_hours": 8,
+              "booked_hours": 0,
+              "booking_rate_pct": 0
+            },
+            {
+              "date": "2026-12-11",
+              "day_name": "Friday",
+              "available_hours": 8,
+              "booked_hours": 0,
+              "booking_rate_pct": 0
+            },
+            {
+              "date": "2026-12-10",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 0,
+              "booking_rate_pct": 0
+            },
+            {
+              "date": "2026-12-09",
+              "day_name": "Wednesday",
+              "available_hours": 8,
+              "booked_hours": 2,
+              "booking_rate_pct": 25
+            },
+            {
+              "date": "2026-12-07",
+              "day_name": "Monday",
+              "available_hours": 8,
+              "booked_hours": 0,
+              "booking_rate_pct": 0
+            },
+            {
+              "date": "2026-12-04",
+              "day_name": "Friday",
+              "available_hours": 8,
+              "booked_hours": 0,
+              "booking_rate_pct": 0
+            },
+            {
+              "date": "2026-12-03",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 0,
+              "booking_rate_pct": 0
+            },
+            {
+              "date": "2026-12-02",
+              "day_name": "Wednesday",
+              "available_hours": 8,
+              "booked_hours": 0,
+              "booking_rate_pct": 0
+            },
+            {
+              "date": "2026-12-01",
+              "day_name": "Tuesday",
+              "available_hours": 8,
+              "booked_hours": 4.4,
+              "booking_rate_pct": 55
+            },
+            {
+              "date": "2026-11-30",
+              "day_name": "Monday",
+              "available_hours": 8,
+              "booked_hours": 2.8,
+              "booking_rate_pct": 35
+            },
+            {
+              "date": "2026-11-27",
+              "day_name": "Friday",
+              "available_hours": 8,
+              "booked_hours": 0,
+              "booking_rate_pct": 0
+            },
+            {
+              "date": "2026-11-26",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 3.5,
+              "booking_rate_pct": 43.8
+            },
+            {
+              "date": "2026-11-25",
+              "day_name": "Wednesday",
+              "available_hours": 8,
+              "booked_hours": 0.6,
+              "booking_rate_pct": 7.5
+            },
+            {
+              "date": "2026-11-24",
+              "day_name": "Tuesday",
+              "available_hours": 8,
+              "booked_hours": 8,
+              "booking_rate_pct": 100
+            },
+            {
+              "date": "2026-11-23",
+              "day_name": "Monday",
+              "available_hours": 8,
+              "booked_hours": 8,
+              "booking_rate_pct": 100
+            },
+            {
+              "date": "2026-11-20",
+              "day_name": "Friday",
+              "available_hours": 8,
+              "booked_hours": 0,
+              "booking_rate_pct": 0
+            },
+            {
+              "date": "2026-11-19",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 5.5,
+              "booking_rate_pct": 68.8
+            },
+            {
+              "date": "2026-11-18",
+              "day_name": "Wednesday",
+              "available_hours": 8,
+              "booked_hours": 0,
+              "booking_rate_pct": 0
+            },
+            {
+              "date": "2026-11-17",
+              "day_name": "Tuesday",
+              "available_hours": 8,
+              "booked_hours": 1.8,
+              "booking_rate_pct": 22.5
+            }
+          ]
+        },
+        {
+          "room_name": "RMA3CREATIVEHUB",
+          "total_available_hours": 176,
+          "total_booked_hours": 45.99999999999999,
+          "booking_rate_pct": 26.1,
+          "max_capacity": 8,
+          "days": [
+            {
+              "date": "2026-12-17",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 1,
+              "booking_rate_pct": 12.5
+            },
+            {
+              "date": "2026-12-16",
+              "day_name": "Wednesday",
+              "available_hours": 8,
+              "booked_hours": 1,
+              "booking_rate_pct": 12.5
+            },
+            {
+              "date": "2026-12-15",
+              "day_name": "Tuesday",
+              "available_hours": 8,
+              "booked_hours": 2.5,
+              "booking_rate_pct": 31.3
+            },
+            {
+              "date": "2026-12-14",
+              "day_name": "Monday",
+              "available_hours": 8,
+              "booked_hours": 4,
+              "booking_rate_pct": 50
+            },
+            {
+              "date": "2026-12-11",
+              "day_name": "Friday",
+              "available_hours": 8,
+              "booked_hours": 1.4,
+              "booking_rate_pct": 17.5
+            },
+            {
+              "date": "2026-12-10",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 2.9,
+              "booking_rate_pct": 36.3
+            },
+            {
+              "date": "2026-12-09",
+              "day_name": "Wednesday",
+              "available_hours": 8,
+              "booked_hours": 2.9,
+              "booking_rate_pct": 36.3
+            },
+            {
+              "date": "2026-12-07",
+              "day_name": "Monday",
+              "available_hours": 8,
+              "booked_hours": 0,
+              "booking_rate_pct": 0
+            },
+            {
+              "date": "2026-12-04",
+              "day_name": "Friday",
+              "available_hours": 8,
+              "booked_hours": 1.4,
+              "booking_rate_pct": 17.5
+            },
+            {
+              "date": "2026-12-03",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 3,
+              "booking_rate_pct": 37.5
+            },
+            {
+              "date": "2026-12-02",
+              "day_name": "Wednesday",
+              "available_hours": 8,
+              "booked_hours": 4,
+              "booking_rate_pct": 50
+            },
+            {
+              "date": "2026-12-01",
+              "day_name": "Tuesday",
+              "available_hours": 8,
+              "booked_hours": 2,
+              "booking_rate_pct": 25
+            },
+            {
+              "date": "2026-11-30",
+              "day_name": "Monday",
+              "available_hours": 8,
+              "booked_hours": 0.9,
+              "booking_rate_pct": 11.3
+            },
+            {
+              "date": "2026-11-27",
+              "day_name": "Friday",
+              "available_hours": 8,
+              "booked_hours": 0.4,
+              "booking_rate_pct": 5
+            },
+            {
+              "date": "2026-11-26",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 2.9,
+              "booking_rate_pct": 36.3
+            },
+            {
+              "date": "2026-11-25",
+              "day_name": "Wednesday",
+              "available_hours": 8,
+              "booked_hours": 1.9,
+              "booking_rate_pct": 23.8
+            },
+            {
+              "date": "2026-11-24",
+              "day_name": "Tuesday",
+              "available_hours": 8,
+              "booked_hours": 2,
+              "booking_rate_pct": 25
+            },
+            {
+              "date": "2026-11-23",
+              "day_name": "Monday",
+              "available_hours": 8,
+              "booked_hours": 4.4,
+              "booking_rate_pct": 55
+            },
+            {
+              "date": "2026-11-20",
+              "day_name": "Friday",
+              "available_hours": 8,
+              "booked_hours": 1,
+              "booking_rate_pct": 12.5
+            },
+            {
+              "date": "2026-11-19",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 3.8,
+              "booking_rate_pct": 47.5
+            },
+            {
+              "date": "2026-11-18",
+              "day_name": "Wednesday",
+              "available_hours": 8,
+              "booked_hours": 0.4,
+              "booking_rate_pct": 5
+            },
+            {
+              "date": "2026-11-17",
+              "day_name": "Tuesday",
+              "available_hours": 8,
+              "booked_hours": 2.2,
+              "booking_rate_pct": 27.5
+            }
+          ]
+        },
+        {
+          "room_name": "RMA3ADRIATICO",
+          "total_available_hours": 176,
+          "total_booked_hours": 42.9,
+          "booking_rate_pct": 24.4,
+          "max_capacity": 6,
+          "days": [
+            {
+              "date": "2026-12-17",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 0.8,
+              "booking_rate_pct": 10
+            },
+            {
+              "date": "2026-12-16",
+              "day_name": "Wednesday",
+              "available_hours": 8,
+              "booked_hours": 1.9,
+              "booking_rate_pct": 23.8
+            },
+            {
+              "date": "2026-12-15",
+              "day_name": "Tuesday",
+              "available_hours": 8,
+              "booked_hours": 2.4,
+              "booking_rate_pct": 30
+            },
+            {
+              "date": "2026-12-14",
+              "day_name": "Monday",
+              "available_hours": 8,
+              "booked_hours": 2,
+              "booking_rate_pct": 25
+            },
+            {
+              "date": "2026-12-11",
+              "day_name": "Friday",
+              "available_hours": 8,
+              "booked_hours": 0,
+              "booking_rate_pct": 0
+            },
+            {
+              "date": "2026-12-10",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 2,
+              "booking_rate_pct": 25
+            },
+            {
+              "date": "2026-12-09",
+              "day_name": "Wednesday",
+              "available_hours": 8,
+              "booked_hours": 1.4,
+              "booking_rate_pct": 17.5
+            },
+            {
+              "date": "2026-12-07",
+              "day_name": "Monday",
+              "available_hours": 8,
+              "booked_hours": 0,
+              "booking_rate_pct": 0
+            },
+            {
+              "date": "2026-12-04",
+              "day_name": "Friday",
+              "available_hours": 8,
+              "booked_hours": 0.8,
+              "booking_rate_pct": 10
+            },
+            {
+              "date": "2026-12-03",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 0.4,
+              "booking_rate_pct": 5
+            },
+            {
+              "date": "2026-12-02",
+              "day_name": "Wednesday",
+              "available_hours": 8,
+              "booked_hours": 2.9,
+              "booking_rate_pct": 36.3
+            },
+            {
+              "date": "2026-12-01",
+              "day_name": "Tuesday",
+              "available_hours": 8,
+              "booked_hours": 3.4,
+              "booking_rate_pct": 42.5
+            },
+            {
+              "date": "2026-11-30",
+              "day_name": "Monday",
+              "available_hours": 8,
+              "booked_hours": 2,
+              "booking_rate_pct": 25
+            },
+            {
+              "date": "2026-11-27",
+              "day_name": "Friday",
+              "available_hours": 8,
+              "booked_hours": 0.5,
+              "booking_rate_pct": 6.3
+            },
+            {
+              "date": "2026-11-26",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 2.9,
+              "booking_rate_pct": 36.3
+            },
+            {
+              "date": "2026-11-25",
+              "day_name": "Wednesday",
+              "available_hours": 8,
+              "booked_hours": 2.4,
+              "booking_rate_pct": 30
+            },
+            {
+              "date": "2026-11-24",
+              "day_name": "Tuesday",
+              "available_hours": 8,
+              "booked_hours": 1.3,
+              "booking_rate_pct": 16.3
+            },
+            {
+              "date": "2026-11-23",
+              "day_name": "Monday",
+              "available_hours": 8,
+              "booked_hours": 1.5,
+              "booking_rate_pct": 18.8
+            },
+            {
+              "date": "2026-11-20",
+              "day_name": "Friday",
+              "available_hours": 8,
+              "booked_hours": 1.4,
+              "booking_rate_pct": 17.5
+            },
+            {
+              "date": "2026-11-19",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 5.4,
+              "booking_rate_pct": 67.5
+            },
+            {
+              "date": "2026-11-18",
+              "day_name": "Wednesday",
+              "available_hours": 8,
+              "booked_hours": 5,
+              "booking_rate_pct": 62.5
+            },
+            {
+              "date": "2026-11-17",
+              "day_name": "Tuesday",
+              "available_hours": 8,
+              "booked_hours": 2.5,
+              "booking_rate_pct": 31.3
             }
           ]
         },
         {
           "room_name": "RMA3TIRRENO",
           "total_available_hours": 176,
-          "total_booked_hours": 42.99999999999999,
-          "booking_rate_pct": 24.4,
+          "total_booked_hours": 42.099999999999994,
+          "booking_rate_pct": 23.9,
           "max_capacity": 6,
           "days": [
+            {
+              "date": "2026-12-17",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 0.5,
+              "booking_rate_pct": 6.3
+            },
             {
               "date": "2026-12-16",
               "day_name": "Wednesday",
@@ -5267,13 +5274,6 @@
               "available_hours": 8,
               "booked_hours": 3.8,
               "booking_rate_pct": 47.5
-            },
-            {
-              "date": "2026-11-16",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 1.4,
-              "booking_rate_pct": 17.5
             }
           ]
         },
@@ -5284,6 +5284,13 @@
           "booking_rate_pct": 11.9,
           "max_capacity": 78,
           "days": [
+            {
+              "date": "2026-12-17",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 0,
+              "booking_rate_pct": 0
+            },
             {
               "date": "2026-12-16",
               "day_name": "Wednesday",
@@ -5430,13 +5437,6 @@
               "available_hours": 8,
               "booked_hours": 0,
               "booking_rate_pct": 0
-            },
-            {
-              "date": "2026-11-16",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
             }
           ]
         },
@@ -5447,6 +5447,13 @@
           "booking_rate_pct": 8.1,
           "max_capacity": 4,
           "days": [
+            {
+              "date": "2026-12-17",
+              "day_name": "Thursday",
+              "available_hours": 8,
+              "booked_hours": 0,
+              "booking_rate_pct": 0
+            },
             {
               "date": "2026-12-16",
               "day_name": "Wednesday",
@@ -5593,13 +5600,6 @@
               "available_hours": 8,
               "booked_hours": 1.5,
               "booking_rate_pct": 18.8
-            },
-            {
-              "date": "2026-11-16",
-              "day_name": "Monday",
-              "available_hours": 8,
-              "booked_hours": 0,
-              "booking_rate_pct": 0
             }
           ]
         }
